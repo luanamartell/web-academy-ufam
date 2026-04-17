@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Formulário de Contato</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    font-size: 36px;
+}
+
+fieldset {
+    margin-bottom: 15px;
+    padding: 10px;
+}
+
+label {
+    display: inline-block;
+    width: 150px;
+    margin-bottom: 5px;
+}
+
+input, select, textarea {
+    margin-bottom: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Formulário de Contato</h1>
+
+<p>Por favor, preencha o formulário abaixo e clique no botão Enviar Mensagem. Agradecemos por seu contato.</p>
+
+<form>
+
+<fieldset>
+<legend>Dados Básicos</legend>
+
+<label>Nome</label>
+<input type="text"><br>
+
+<label>E-mail</label>
+<input type="email" placeholder="seunome@dominio.com.br"><br>
+
+<label>Website</label>
+<input type="url" placeholder="http://"><br>
+
+</fieldset>
+
+<fieldset>
+<legend>Seu curso no Instituto de Computação</legend>
+
+<input type="radio" name="curso"> Ciência da Computação<br>
+<input type="radio" name="curso"> Sistemas de Informação<br>
+<input type="radio" name="curso"> Engenharia da Computação<br>
+
+</fieldset>
+
+<fieldset>
+<legend>Assinale as linguagens já usadas por você:</legend>
+
+Java <input type="checkbox">
+C <input type="checkbox">
+C++ <input type="checkbox">
+Perl <input type="checkbox">
+Python <input type="checkbox">
+Javascript <input type="checkbox">
+
+</fieldset>
+
+<fieldset>
+<legend>Dados Complementares</legend>
+
+<label>Cor Favorita</label>
+<input type="color"><br>
+
+<label>Data de Nascimento</label>
+<input type="date"><br>
+
+<label>Ano de Entrada</label>
+<input type="number" value="2000"><br>
+
+<label>Nota para este site</label>
+<input type="range"><br>
+
+</fieldset>
+
+<fieldset>
+<legend>Área de atuação</legend>
+
+<select>
+<option>Banco de Dados</option>
+<option>Desenvolvimento Web</option>
+<option>Redes</option>
+<option>Inteligência Artificial</option>
+</select>
+
+</fieldset>
+
+<fieldset>
+<legend>Submeta seu currículo vitae</legend>
+
+<input type="file">
+
+</fieldset>
+
+<fieldset>
+<legend>Digite sua Mensagem</legend>
+
+<textarea rows="5" cols="50">Este é o valor padrão!</textarea>
+
+</fieldset>
+
+<input type="reset" value="Resetar Dados">
+<input type="submit" value="Enviar Mensagem">
+
+</form>
+
+</body>
+</html>
